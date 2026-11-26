@@ -3,7 +3,7 @@
   <img src="assets/banner.svg" alt="Felippe Yann" width="100%">
 </p>
 
-Data science, machine learning and product engineering. I build data products end to end: statistical models, data pipelines, analytics dashboards and shipped SaaS products. Based in Brazil.
+Data engineer focused on revenue data. I build and operate the data layer behind commercial operations: operational data stores, API ingestion, entity resolution, reverse ETL back into the CRM, and the BI that leadership reads. I also ship data-heavy products end to end. Based in Florianópolis, Brazil.
 
 **Portfolio: [felippeyann.github.io](https://felippeyann.github.io)**
 
@@ -11,10 +11,11 @@ Data science, machine learning and product engineering. I build data products en
 
 | Project | What it is |
 |---|---|
+| [Marionette ODS](https://felippeyann.github.io/marionette-ods/) | Interactive demo of a unified revenue data platform: operational data store, golden record (MDM) with provenance, and reverse ETL that writes decisions back into the CRM. Mirrors the architecture I run in production, with 100% synthetic data. [Repo](https://github.com/felippeyann/marionette-ods) |
 | [Auditor ATS](https://cvaudit.com.br) | AI resume-analysis SaaS (B2C, Brazil), solo-built and running in production on serverless Firebase: LLM report pipeline, payments, LGPD by design, and a 10-view internal admin console I built to run it. [Case study](case-studies/auditor-ats.md) &middot; [Admin console](https://felippeyann.github.io/auditor-admin.html) |
-| [worldcup-2026-forecasting](https://github.com/felippeyann/worldcup-2026-forecasting) | Dixon-Coles + Elo probabilistic model for the 2026 World Cup, operated live during the tournament. Brier 0.531 over 100 real matches (uniform baseline 0.667); pre-tournament Monte Carlo had the eventual champion as 2nd favourite. |
+| [AgentFi](https://github.com/felippeyann/agentfi) | Self-hosted spend controls and payment ledger for AI agents that buy paid APIs via x402 (HTTP 402). Budget enforced before signing, payment and delivery recorded separately, uncertain payments reconciled against the chain. TypeScript API + MCP server, developer alpha. [agentfi.cc](https://agentfi.cc) |
 | [sales-analytics-dashboards](https://github.com/felippeyann/sales-analytics-dashboards) | 8 interactive sales & marketing BI dashboards (vanilla JS + ECharts), built for a B2B SaaS revenue operation. [Live demo](https://felippeyann.github.io/sales-analytics-dashboards/) with synthetic data. |
-| Lexi | Personalized AI news curation app (Expo + Firebase), technical beta. [Case study](case-studies/lexi.md) |
+| [worldcup-2026-forecasting](https://github.com/felippeyann/worldcup-2026-forecasting) | Dixon-Coles + Elo probabilistic model for the 2026 World Cup, operated live during the tournament. Brier 0.531 over 100 real matches (uniform baseline 0.667). |
 
 ## Visual tour
 
@@ -39,22 +40,22 @@ Data science, machine learning and product engineering. I build data products en
 
 Work I can't open-source lives here as engineering write-ups:
 
-- [Auditor ATS: a solo-built AI SaaS in production](case-studies/auditor-ats.md)
-- [Lexi: AI news curation, from RSS ingestion to adaptive synthesis](case-studies/lexi.md)
 - [RevOps data platform for a financial-market consultancy](case-studies/revops-analytics.md)
 - [BI and analytics for a B2B CRM SaaS company](case-studies/crm-saas-bi.md)
+- [Auditor ATS: a solo-built AI SaaS in production](case-studies/auditor-ats.md)
+- [Lexi: AI news curation, from RSS ingestion to adaptive synthesis](case-studies/lexi.md)
 
 ## Stack
 
-- **Modeling / DS**: Python, NumPy, statistical modeling (Poisson models, Monte Carlo simulation, maximum-likelihood calibration, Brier/log-loss evaluation), matplotlib
-- **Data engineering**: PostgreSQL, Supabase, BigQuery, Google Sheets automation, ETL pipelines, scheduled jobs
-- **LLM engineering**: Claude API, Gemini API, structured-output pipelines, LLM evaluation architectures, prompt systems in production
-- **Product / full-stack**: Firebase (Functions, Firestore, Hosting), Node.js, TypeScript, Expo / React Native, vanilla JS, ECharts, Google Apps Script
-- **Practices**: CI with test gates, deploy guards born from real incidents, LGPD-compliant data design, honest metrics
+- **Data engineering**: SQL, Python, PostgreSQL, Supabase, BigQuery, layered modeling (raw, conformed, serving), API and webhook ingestion, scheduled jobs (pg_cron), Edge Functions (TypeScript), entity resolution and golden record, reverse ETL into the CRM, sync health checks
+- **Revenue operations**: CRM data modeling and hygiene, funnel and pipeline analytics, forecasting, lead scoring, field retirement with history snapshots
+- **BI**: ECharts, executive dashboards, auditable reports tied to data snapshots
+- **LLM engineering**: Claude API, Gemini API, structured-output pipelines, evaluation architectures where the LLM never does arithmetic, MCP servers
+- **Product / full-stack**: Firebase (Functions, Firestore, Hosting), Node.js, TypeScript, vanilla JS, Expo / React Native
+- **Practices**: PR-gated migrations, CI with test gates, LGPD-compliant data design, honest metrics
 
 ## Contact
 
 - Portfolio: [felippeyann.github.io](https://felippeyann.github.io)
-- GitHub: [@felippeyann](https://github.com/felippeyann)
 - LinkedIn: [in/felippeyann](https://www.linkedin.com/in/felippeyann/)
 - Email: felippe.yann@gmail.com
