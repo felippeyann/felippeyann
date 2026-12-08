@@ -5,7 +5,7 @@
 
 Data engineer focused on revenue data. I build and operate the data layer behind commercial operations: operational data stores, API ingestion, entity resolution, reverse ETL back into the CRM, and the BI that leadership reads. I also ship data-heavy products end to end. Based in Florianópolis, Brazil.
 
-**Portfolio: [felippeyann.github.io](https://felippeyann.github.io)**
+**Portfolio: [felippeyann.github.io](https://felippeyann.github.io)** &middot; **[CV (PDF)](https://felippeyann.github.io/assets/Felippe_Yann_CV.pdf)**
 
 ## Featured projects
 
@@ -57,5 +57,6 @@ Work I can't open-source lives here as engineering write-ups:
 ## Contact
 
 - Portfolio: [felippeyann.github.io](https://felippeyann.github.io)
+- CV: [PDF](https://felippeyann.github.io/assets/Felippe_Yann_CV.pdf)
 - LinkedIn: [in/felippeyann](https://www.linkedin.com/in/felippeyann/)
 - Email: felippe.yann@gmail.com
